@@ -1,0 +1,6 @@
+{
+  "name": "TOMTOM — Bangkok Street Food Stockholm",
+  "description": "TOMTOM Bangkok Street Food in Stockholm at Hamngatan 10, 111 47 (PK Huset). Eat in or takeout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
